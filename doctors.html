@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الأطباء والعيادات | دليل أطباء إربد</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+
+      <a class="brand" href="index.html">
+        <span class="brand-icon">✚</span>
+        طبيبي <span class="brand-city">إربد</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">الرئيسية</a>
+        <a class="active" href="doctors.html">الأطباء</a>
+        <a href="#searchPanel">ابحث عن طبيب</a>
+        <a href="booking.html">احجز موعدك</a>
+        <a href="my-appointments.html">مواعيدي</a>
+        <a href="staff.html">Staff</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="container page-main">
+
+    <section class="page-title">
+      <span class="eyebrow">دليل إربد الطبي</span>
+      <h1>الأطباء والعيادات</h1>
+      <p>استخدم خيارات البحث للوصول إلى الطبيب المناسب.</p>
+    </section>
+
+    <section class="search-panel" id="searchPanel">
+
+      <div class="search-field search-wide">
+        <label for="nameSearch">اسم الطبيب أو العيادة</label>
+        <input id="nameSearch" type="search" placeholder="مثال: أحمد أو مركز طبي">
+      </div>
+
+      <div class="search-field">
+        <label for="specialtyFilter">التخصص</label>
+        <select id="specialtyFilter">
+          <option value="">كل التخصصات</option>
+        </select>
+      </div>
+
+      <div class="search-field">
+        <label for="areaFilter">المنطقة</label>
+        <select id="areaFilter">
+          <option value="">كل المناطق</option>
+        </select>
+      </div>
+
+      <button class="btn btn-primary search-button" id="resetFilters">مسح البحث</button>
+
+    </section>
+
+    <div class="results-bar">
+      <h2>قائمة الأطباء</h2>
+      <span id="resultsCount">0 نتيجة</span>
+    </div>
+
+    <section class="doctors-grid" id="doctorsGrid" aria-live="polite"></section>
+
+    <div class="empty-state" id="emptyState">
+      <div class="empty-icon">⌕</div>
+      <h3>لا توجد بيانات لعرضها حالياً</h3>
+      <p>أضف بيانات الأطباء الموثّقة داخل ملف <b>js/doctors-data.js</b> وستظهر هنا تلقائياً.</p>
+    </div>
+
+    <section class="data-note">
+      <strong>ملاحظة حول دقة البيانات</strong>
+      <p>
+        أُخذت الأسماء والتخصصات والمناطق وأرقام الهواتف من دليل Nshamah المنشور.
+        الدليل يعرض المنطقة العامة لبعض الأطباء ولا يعرض اسم العيادة أو عنوان الشارع؛
+        لذلك وُضّحت هذه الحقول بدلاً من تخمينها. اتصل بالرقم قبل الزيارة للتأكد من أنه ما زال فعالاً.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 دليل أطباء إربد</span>
+      <span>مشروع جامعي – دليل معلوماتي</span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/doctors.js"></script>
+<script src="js/main.js"></script>
+<script type="module" src="js/auth.js"></script>
+
+</body>
+</html>

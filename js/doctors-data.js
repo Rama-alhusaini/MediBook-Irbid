@@ -1,0 +1,20 @@
+/* بيانات أطباء منشورة في دليل الشبكة الطبية Medexa لعام 2023.
+   تم نقل الأسماء والتخصصات وأرقام الهواتف والعناوين كما وردت في صفحات الدليل المشار إليها.
+   تنبيه: الدليل قديم نسبياً؛ يرجى الاتصال للتحقق من استمرار الرقم ومكان العيادة قبل الاعتماد عليه. */
+export const doctors = [
+  {"id": 1, "name": "د. حسام الروسان", "specialty": "أمراض باطنية", "clinic": "عيادات ابن النفيس", "area": "إربد", "address": "إربد – عيادات ابن النفيس", "phone": "02 727 2223", "source": "https://medexagroup.com/assets/medical-network.pdf#page=212"},
+  {"id": 2, "name": "د. إيمان الشهابي", "specialty": "أمراض باطنية", "clinic": "مجمع الأورال سنتر", "area": "إربد", "address": "إربد – مجمع الأورال سنتر", "phone": "0798534030", "source": "https://medexagroup.com/assets/medical-network.pdf#page=212"},
+  {"id": 3, "name": "د. رفاد محمد", "specialty": "أمراض باطنية", "clinic": "مستشفى إربد التخصصي", "area": "إربد", "address": "إربد – مستشفى إربد التخصصي", "phone": "02 710 3100", "source": "https://medexagroup.com/assets/medical-network.pdf#page=212"},
+  {"id": 4, "name": "د. زهير الشواقفة", "specialty": "أمراض باطنية", "clinic": "مجمع سمارة", "area": "إربد", "address": "إربد – شارع بغداد، مجمع سمارة", "phone": "0799018196", "source": "https://medexagroup.com/assets/medical-network.pdf#page=212"},
+  {"id": 5, "name": "د. خليفة العمري", "specialty": "أمراض باطنية", "clinic": "عيادة خاصة", "area": "إربد", "address": "إربد – شارع بغداد، فوق بنك الراجحي", "phone": "0772135759", "source": "https://medexagroup.com/assets/medical-network.pdf#page=212"},
+  {"id": 6, "name": "د. رجا قندح", "specialty": "أمراض باطنية", "clinic": "مجمع أبو السميد", "area": "إربد", "address": "إربد – شارع السينما، مجمع أبو السميد", "phone": "0795200144", "source": "https://medexagroup.com/assets/medical-network.pdf#page=212"},
+  {"id": 7, "name": "د. يونس لفي", "specialty": "أمراض باطنية", "clinic": "مجمع إربد الطبي", "area": "إربد", "address": "إربد – مجمع إربد الطبي", "phone": "0795706049", "source": "https://medexagroup.com/assets/medical-network.pdf#page=212"},
+  {"id": 8, "name": "د. فائق اليوناني", "specialty": "أمراض باطنية", "clinic": "مجمع مكة", "area": "إربد", "address": "إربد – شارع السينما، مجمع مكة", "phone": "0779256251", "source": "https://medexagroup.com/assets/medical-network.pdf#page=212"},
+  {"id": 9, "name": "د. سامي الصمادي", "specialty": "أمراض باطنية", "clinic": "عيادات ابن النفيس", "area": "إربد", "address": "إربد – عيادات ابن النفيس", "phone": "0795310799", "source": "https://medexagroup.com/assets/medical-network.pdf#page=212"},
+  {"id": 10, "name": "د. يوسف داود", "specialty": "أمراض باطنية", "clinic": "صيداوي سنتر", "area": "إربد", "address": "إربد – صيداوي سنتر", "phone": "0775341904", "source": "https://medexagroup.com/assets/medical-network.pdf#page=212"},
+  {"id": 11, "name": "د. مراد شطناوي", "specialty": "أمراض باطنية", "clinic": "مركز إربد الطبي الاستشاري", "area": "إربد", "address": "إربد – مركز إربد الطبي الاستشاري", "phone": "0795858133", "source": "https://medexagroup.com/assets/medical-network.pdf#page=212"},
+  {"id": 12, "name": "د. سوزان الصباغ", "specialty": "أمراض باطنية", "clinic": "مجمع الحاوي", "area": "إربد", "address": "إربد – مجمع الحاوي", "phone": "02 724 6107", "source": "https://medexagroup.com/assets/medical-network.pdf#page=212"},
+  {"id": 13, "name": "د. فايز القاضي", "specialty": "طب عام", "clinic": "مجمع الشفاء الطبي", "area": "إربد", "address": "إربد – شارع الملك طلال، مجمع الشفاء الطبي", "phone": "0788864182", "source": "https://medexagroup.com/assets/medical-network.pdf#page=211"},
+  {"id": 14, "name": "د. معاذ المغربي", "specialty": "طب عام", "clinic": "مجمع إربد الطبي", "area": "إربد", "address": "إربد – شارع السينما، مجمع إربد الطبي", "phone": "0789238886", "source": "https://medexagroup.com/assets/medical-network.pdf#page=211"},
+  {"id": 15, "name": "د. نضال عبيدات", "specialty": "طب عام", "clinic": "عيادة خاصة", "area": "إربد", "address": "إربد – مقابل البوابة الشمالية لجامعة اليرموك", "phone": "0799699343", "source": "https://medexagroup.com/assets/medical-network.pdf#page=211"}
+];

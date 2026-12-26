@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>مواعيدي | طبيبي إربد</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="site-header">
+
+        <div class="container nav-wrap">
+
+            <a class="brand" href="index.html">
+                <span class="brand-icon">✚</span>
+                طبيبي <span class="brand-city">إربد</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="فتح القائمة">
+
+                ☰
+
+            </button>
+
+            <nav class="main-nav" id="mainNav">
+
+                <a href="index.html">الرئيسية</a>
+                <a href="doctors.html">الأطباء</a>
+                <a href="doctors.html#searchPanel">ابحث عن طبيب</a>
+                <a href="booking.html">احجز موعدك</a>
+                <a class="active" href="my-appointments.html">مواعيدي</a>
+                <a href="dashboard.html">لوحة التحكم</a>
+                <a href="staff.html">Staff</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="page-main">
+
+        <div class="container">
+
+            <div class="page-title">
+
+                <h1>مواعيدي</h1>
+
+                <p>
+                    يمكنك مشاهدة مواعيدك وإدارتها من هنا.
+                </p>
+
+            </div>
+
+
+            <!-- Search -->
+            <section class="search-panel appointments-search">
+
+                <div class="search-field">
+
+                    <label for="searchNationalId">
+                        الرقم الوطني
+                    </label>
+
+                    <input
+                        type="text"
+                        id="searchNationalId"
+                        placeholder="أدخل الرقم الوطني المكوّن من 10 أرقام"
+                        maxlength="10"
+                        inputmode="numeric"
+                        autocomplete="off"
+                        required
+                    >
+
+                </div>
+
+                <button
+                    type="button"
+                    id="searchAppointmentsBtn"
+                    class="btn btn-primary">
+
+                    عرض مواعيدي
+
+                </button>
+
+            </section>
+
+
+            <!-- Appointments Results -->
+            <section class="appointments-results">
+
+                <div id="appointmentsList">
+
+                    <div class="empty-state" style="display:block;">
+
+                        <div class="empty-icon">📅</div>
+
+                        <h3>مواعيدك الطبية</h3>
+
+                        <p>
+                            أدخل رقمك الوطني لعرض مواعيدك.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Edit Appointment Modal -->
+            <div
+                id="editAppointmentModal"
+                class="appointment-modal"
+                hidden>
+
+                <div class="appointment-modal-content">
+
+                    <h2>تعديل الموعد</h2>
+
+                    <input
+                        type="hidden"
+                        id="editAppointmentId"
+                    >
+
+                    <div class="search-field">
+
+                        <label for="editAppointmentDoctor">
+                            الطبيب الجديد
+                        </label>
+
+                        <select id="editAppointmentDoctor">
+
+                            <option value="">
+                                اختر الطبيب
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="search-field">
+
+                        <label for="editAppointmentDate">
+                            تاريخ الموعد الجديد
+                        </label>
+
+                        <input
+                            type="date"
+                            id="editAppointmentDate"
+                        >
+
+                    </div>
+
+
+                    <div class="search-field">
+
+                        <label for="editAppointmentTime">
+                            وقت الموعد الجديد
+                        </label>
+
+                        <select id="editAppointmentTime">
+
+                            <option value="">
+                                اختر الوقت
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="modal-actions">
+
+                        <button
+                            type="button"
+                            id="saveAppointmentChanges"
+                            class="btn btn-primary">
+
+                            حفظ التعديلات
+
+                        </button>
+
+                        <button
+                            type="button"
+                            id="closeEditAppointment"
+                            class="btn btn-light">
+
+                            إغلاق
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <span>© 2026 دليل أطباء إربد</span>
+
+            <span>مشروع جامعي – دليل معلوماتي</span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Main Navigation -->
+    <script type="module" src="js/main.js"></script>
+
+    <!-- Firebase Booking and Appointments -->
+    <script type="module" src="js/booking.js"></script>
+    <script type="module" src="js/auth.js"></script>
+
+</body>
+</html>

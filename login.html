@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول | طبيبي إربد</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="header">
+        <div class="nav-container">
+
+            <a href="login.html" class="logo">
+                ✚ طبيبي إربد
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button">
+                ☰
+            </button>
+
+            <nav class="main-nav" id="mainNav">
+                <a href="login.html" class="active">تسجيل الدخول</a>
+                <a href="staff.html">Staff</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Login Section -->
+    <main class="auth-section">
+
+        <div class="container">
+
+            <div class="auth-card">
+
+                <div class="language-switch">
+                    <button type="button" id="languageBtn">
+                        English
+                    </button>
+                </div>
+
+                <div class="auth-icon">✚</div>
+
+                <h1>MediBook Irbid</h1>
+
+                <h2 id="welcomeTitle">مرحباً بعودتك!</h2>
+
+                <p id="loginDescription">
+                    سجّلي الدخول للوصول إلى حسابك ومواعيدك.
+                </p>
+
+                <form id="loginForm">
+
+                    <div class="form-group">
+                        <label for="loginEmail" id="emailLabel">
+                            البريد الإلكتروني
+                        </label>
+
+                        <input
+                            type="email"
+                            id="loginEmail"
+                            placeholder="البريد الإلكتروني"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword" id="passwordLabel">
+                            كلمة المرور
+                        </label>
+
+                        <input
+                            type="password"
+                            id="loginPassword"
+                            placeholder="كلمة المرور"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" id="loginBtn" class="btn btn-primary">
+                        تسجيل الدخول
+                    </button>
+
+                </form>
+
+                <p class="auth-footer">
+                    <span id="accountText">ليس لديك حساب؟</span>
+                    <a href="signup.html" id="signupLink">إنشاء حساب</a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Language Script -->
+    <script>
+
+        let currentLanguage = localStorage.getItem("language") || "ar";
+
+        const translations = {
+            ar: {
+                welcome: "مرحباً بعودتك!",
+                description: "سجّلي الدخول للوصول إلى حسابك ومواعيدك.",
+                emailLabel: "البريد الإلكتروني",
+                emailPlaceholder: "البريد الإلكتروني",
+                passwordLabel: "كلمة المرور",
+                passwordPlaceholder: "كلمة المرور",
+                login: "تسجيل الدخول",
+                account: "ليس لديك حساب؟",
+                signup: "إنشاء حساب",
+                language: "English",
+                title: "تسجيل الدخول | طبيبي إربد"
+            },
+
+            en: {
+                welcome: "Welcome Back!",
+                description: "Login to access your account and appointments.",
+                emailLabel: "Email Address",
+                emailPlaceholder: "Email Address",
+                passwordLabel: "Password",
+                passwordPlaceholder: "Password",
+                login: "Login",
+                account: "Don't have an account?",
+                signup: "Create Account",
+                language: "العربية",
+                title: "MediBook - Login"
+            }
+        };
+
+        function updateLanguage() {
+
+            const t = translations[currentLanguage];
+            const isArabic = currentLanguage === "ar";
+
+            document.documentElement.lang = currentLanguage;
+            document.documentElement.dir = isArabic ? "rtl" : "ltr";
+
+            document.title = t.title;
+
+            document.getElementById("languageBtn").textContent = t.language;
+            document.getElementById("welcomeTitle").textContent = t.welcome;
+            document.getElementById("loginDescription").textContent = t.description;
+
+            document.getElementById("emailLabel").textContent = t.emailLabel;
+            document.getElementById("loginEmail").placeholder = t.emailPlaceholder;
+
+            document.getElementById("passwordLabel").textContent = t.passwordLabel;
+            document.getElementById("loginPassword").placeholder = t.passwordPlaceholder;
+
+            document.getElementById("loginBtn").textContent = t.login;
+            document.getElementById("accountText").textContent = t.account;
+            document.getElementById("signupLink").textContent = t.signup;
+        }
+
+        document.getElementById("languageBtn").addEventListener("click", function () {
+
+            currentLanguage = currentLanguage === "ar" ? "en" : "ar";
+
+            localStorage.setItem("language", currentLanguage);
+
+            updateLanguage();
+
+        });
+
+        updateLanguage();
+
+    </script>
+
+    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/auth.js"></script>
+
+</body>
+</html>
